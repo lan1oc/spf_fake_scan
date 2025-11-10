@@ -300,29 +300,6 @@ v=spf1 include:spf.163.com ip4:192.168.1.1 -all
 - 确保URL格式正确
 - 域名至少包含一个点（`.`）
 
-## 🔧 开发与部署
-
-### 上传到 GitHub
-
-如果你想将代码推送到自己的 GitHub 仓库：
-
-```bash
-# 初始化 Git 仓库（如果还没有）
-git init
-
-# 添加远程仓库
-git remote add origin https://github.com/lan1oc/spf_fake_scan.git
-
-# 添加文件（targets.txt 会被自动忽略）
-git add .
-
-# 提交
-git commit -m "Initial commit"
-
-# 推送到 GitHub
-git push -u origin main
-```
-
 **重要提示**：
 - ✅ `targets.txt` 已被 `.gitignore` 忽略，不会被上传
 - ✅ `targets.txt.example` 会被上传，作为示例
