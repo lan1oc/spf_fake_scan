@@ -1,0 +1,22 @@
+# 目标域名示例文件
+# 
+# 使用说明：
+# 1. 复制此文件为 targets.txt
+# 2. 在 targets.txt 中添加你要测试的域名或URL
+# 3. 每行一个域名/URL，支持注释（以 # 开头）
+#
+# 支持的格式：
+# - 纯域名：example.com
+# - 带www：www.example.com  
+# - URL格式：http://www.example.com
+# - HTTPS：https://example.com/path
+# - 邮箱格式：admin@example.com
+# - 二级域名：www.company.com.cn
+
+# 示例域名（请替换为实际目标）
+example.com
+www.test.org
+http://www.demo.com.cn
+https://www.sample.co.uk
+admin@company.com
+
